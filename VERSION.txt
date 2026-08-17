@@ -1,0 +1,12 @@
+UI Kit for Builders — by iScaleLabs
+Version 1.1 — 2026-08-17
+
+1.1 — after a 4-model critique (Codex, Claude, Kimi, Grok): respect existing token systems (never re-theme on a
+      one-screen task); proportional effort; honest verification instead of a self-score; `/ui-review` fence fixed;
+      Tailwind v3/v4 + shadcn OKLCH variable mapping; type scale adds 15; palette = gray + accent scales; focus ring
+      matches shadcn; WCAG 2.2 target sizes; micro-interactions default is small; `never linear` scoped to UI motion;
+      spring syntax fixed in the template; ships GEMINI.md, .github/copilot-instructions.md and .windsurf/rules/ too
+      (identical bodies) so it drops into any tool
+1.0 — first release
+
+Home: https://github.com/iScale-Builders/ui-kit-for-builders · listing + feedback: https://www.iscalelabs.com/iscalexchange/projects/ui-kit-for-builders
